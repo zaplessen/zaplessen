@@ -5,7 +5,7 @@
   <img width="16" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" height="40" alt="github logo" />
   <img width="16" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Android_robot.svg" height="40" alt="android logo" />
+  <img src="https://developer.android.com/images/brand/android-head_flat.svg" height="40" alt="android logo" />
 </div>
 
 <div align="center">
