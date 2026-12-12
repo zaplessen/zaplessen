@@ -1,4 +1,4 @@
-<h1 align="center">zaplessen / experienced coder </h1>
+<h1 align="center">zaplessen / shitvibecoder </h1>
 
 <div align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/Google_Gemini_logo.svg" height="40" alt="google gemini logo" />
